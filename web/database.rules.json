@@ -1,0 +1,15 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$code": {
+        ".read": "$code.matches(/^[A-Z]{4}$/)",
+        ".write": "$code.matches(/^[A-Z]{4}$/)",
+        "st":  { ".validate": "newData.hasChildren(['code', 'phase', 'players'])" },
+        "req": { "$id": { ".validate": "newData.hasChildren(['type', 'pid'])" } },
+        "emo": { "$id": { ".validate": "newData.hasChildren(['pid', 'e'])" } }
+      }
+    }
+  }
+}

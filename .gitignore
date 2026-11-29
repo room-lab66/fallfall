@@ -1,0 +1,15 @@
+# Firebase local state
+web/.firebase/
+web/firebase-debug.log
+web/database-debug.log
+
+# Android / Gradle generated files
+.gradle/
+**/.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+
+# macOS
+.DS_Store
