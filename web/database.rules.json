@@ -8,7 +8,8 @@
         ".write": "$code.matches(/^[A-Z]{4}$/)",
         "st":  { ".validate": "newData.hasChildren(['code', 'phase', 'players'])" },
         "req": { "$id": { ".validate": "newData.hasChildren(['type', 'pid'])" } },
-        "emo": { "$id": { ".validate": "newData.hasChildren(['pid', 'e'])" } }
+        "emo": { "$id": { ".validate": "newData.hasChildren(['pid', 'e'])" } },
+        "chat": { "$id": { ".validate": "newData.hasChildren(['pid', 't']) && newData.child('t').isString() && newData.child('t').val().length <= 80" } }
       }
     }
   }
